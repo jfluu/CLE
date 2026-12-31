@@ -20,12 +20,16 @@ public class Pin {
         net.connect(this);
     }
 
-    public void drive(double voltage) {
+    public void drive(PinValue val) {
         if (type == PinType.INPUT || type == PinType.POWER_INPUT) {
             throw new RuntimeException("Cannot drive input pin %s".formatted(this.toString()));
         }
-        driving = true;
-        if (net != null) net.drive(this, voltage);
+        if (val.state == PinState.DRIVING) {
+            driving = true;
+            if (net != null) net.drive(this, val.voltage);
+        } else if (val.state == PinState.FLOATING) {
+            driving = false;
+        }
     }
 
     public double read() {
@@ -57,5 +61,14 @@ public class Pin {
         OPEN_EMITTER,
         POWER_INPUT,
         POWER_OUTPUT,
+    }
+
+    public enum PinState {
+        DRIVING,
+        FLOATING,
+        UNDEFINED
+    }
+
+    public record PinValue(double voltage, PinState state) {
     }
 }

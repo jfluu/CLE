@@ -43,7 +43,7 @@ public abstract class QuadLogicAlt extends Component {
         };
     }
 
-    protected abstract double calculate(Pin pinA, Pin pinB);
+    protected abstract Pin.PinValue calculate(Pin pinA, Pin pinB);
 
     @Override
     public void tick() {
