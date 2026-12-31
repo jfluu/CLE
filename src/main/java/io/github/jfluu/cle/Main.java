@@ -9,9 +9,9 @@ public class Main {
         Net net1 = new Net();
         Net net2 = new Net();
 
-        _1.getPin(0).connect(net1);
-        _1.getPin(1).connect(net1);
-        _1.getPin(2).connect(net2);
+        _1.connectPin(0, net1);
+        _1.connectPin(1, net1);
+        _1.connectPin(2, net2);
 
         net1.drive(null, 0.2);
         _1.tick();

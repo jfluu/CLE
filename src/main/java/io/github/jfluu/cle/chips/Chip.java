@@ -1,5 +1,6 @@
 package io.github.jfluu.cle.chips;
 
+import io.github.jfluu.cle.interconnect.Net;
 import io.github.jfluu.cle.interconnect.Pin;
 
 import java.util.concurrent.atomic.AtomicLong;
@@ -18,6 +19,10 @@ public class Chip {
     }
 
     public void tick() {
+    }
+
+    public void connectPin(int i, Net net) {
+        pins[i].connect(net);
     }
 
     public Pin getPin(int i) {
