@@ -44,6 +44,7 @@ public class SN74LS00 extends Chip {
         else return VO_HIGH;
     }
 
+    @Override
     public void tick() {
         pins[2].drive(nand(pins[0], pins[1]));
         pins[5].drive(nand(pins[3], pins[4]));
