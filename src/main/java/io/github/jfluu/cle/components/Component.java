@@ -5,7 +5,7 @@ import io.github.jfluu.cle.interconnect.Pin;
 
 import java.util.concurrent.atomic.AtomicLong;
 
-public class Component {
+public abstract class Component {
     protected static final AtomicLong CLASS_COUNTER = new AtomicLong(1);
     protected final String name;
     protected Pin[] pins;
@@ -18,8 +18,7 @@ public class Component {
         this.name = name;
     }
 
-    public void tick() {
-    }
+    public abstract void tick();
 
     public void connectPin(int i, Net net) {
         pins[i].connect(net);
