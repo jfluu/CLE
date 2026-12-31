@@ -1,11 +1,11 @@
 package io.github.jfluu.cle;
 
-import io.github.jfluu.cle.components.logic.SN74LS01;
+import io.github.jfluu.cle.components.logic.SN74LS00;
 import io.github.jfluu.cle.interconnect.Net;
 
 public class Main {
     static void main() {
-        SN74LS01 _1 = new SN74LS01();
+        SN74LS00 _1 = new SN74LS00();
         Net net1 = new Net();
         Net net2 = new Net();
         Net net3 = new Net();
@@ -31,6 +31,6 @@ public class Main {
 
         net1.drive(null, 0.2);
         _1.tick();
-        System.out.printf("0.2 & 0.2 = %f%n", net3.read());
+        System.out.printf("0.2 ~& 0.2 = %f%n", net3.read());
     }
 }

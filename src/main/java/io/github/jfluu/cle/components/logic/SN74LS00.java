@@ -29,7 +29,7 @@ public class SN74LS00 extends Component {
         };
     }
 
-    private Pin.PinValue nand(Pin pinA, Pin pinB) {
+    private double nand(Pin pinA, Pin pinB) {
         double a = pinA.read();
         double b = pinB.read();
 
@@ -39,9 +39,10 @@ public class SN74LS00 extends Component {
         boolean b_high = VI_HIGH <= b && b <= 5;
         boolean b_low = 0 <= b && b <= VI_LOW;
 
-        if (a_high && b_high) return new Pin.Voltage(VO_LOW);
-        else if (a_low || b_low) return new Pin.Voltage(VO_HIGH);
-        else return new Pin.Voltage(0);
+        if (!(a_high || a_low || b_high || b_low)) return 0;
+
+        if (a_high && b_high) return VO_LOW;
+        else return VO_HIGH;
     }
 
     @Override
