@@ -14,9 +14,8 @@ public class SN74LS00 extends QuadLogic {
         boolean b_high = VI_HIGH <= b && b <= 5;
         boolean b_low = 0 <= b && b <= VI_LOW;
 
-        if (!(a_high || a_low || b_high || b_low)) return 0;
-
         if (a_high && b_high) return VO_LOW;
-        else return VO_HIGH;
+        else if (a_low || b_low) return VO_HIGH;
+        else return 0;
     }
 }
