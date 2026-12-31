@@ -36,4 +36,8 @@ public class Net {
     public double read() {
         return voltage;
     }
+
+    public String toString() {
+        return name;
+    }
 }
