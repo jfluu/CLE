@@ -1,5 +1,6 @@
-package io.github.jfluu.cle.components;
+package io.github.jfluu.cle.components.logic;
 
+import io.github.jfluu.cle.components.Component;
 import io.github.jfluu.cle.interconnect.Pin;
 import io.github.jfluu.cle.interconnect.Pin.PinType;
 
