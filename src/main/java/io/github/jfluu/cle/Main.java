@@ -1,6 +1,6 @@
 package io.github.jfluu.cle;
 
-import io.github.jfluu.cle.chips.SN74LS01;
+import io.github.jfluu.cle.components.SN74LS01;
 import io.github.jfluu.cle.interconnect.Net;
 
 public class Main {

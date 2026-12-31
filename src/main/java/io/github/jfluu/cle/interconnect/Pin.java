@@ -1,15 +1,15 @@
 package io.github.jfluu.cle.interconnect;
 
-import io.github.jfluu.cle.chips.Chip;
+import io.github.jfluu.cle.components.Component;
 
 public class Pin {
     private final PinType type;
-    private final Chip owner;
+    private final Component owner;
     private final String name;
     private Net net;
     private boolean driving = false;
 
-    public Pin(PinType type, String name, Chip owner) {
+    public Pin(PinType type, String name, Component owner) {
         this.type = type;
         this.name = name;
         this.owner = owner;

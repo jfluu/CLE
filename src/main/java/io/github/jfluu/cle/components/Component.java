@@ -1,20 +1,20 @@
-package io.github.jfluu.cle.chips;
+package io.github.jfluu.cle.components;
 
 import io.github.jfluu.cle.interconnect.Net;
 import io.github.jfluu.cle.interconnect.Pin;
 
 import java.util.concurrent.atomic.AtomicLong;
 
-public class Chip {
+public class Component {
     protected static final AtomicLong CLASS_COUNTER = new AtomicLong(1);
     protected final String name;
     protected Pin[] pins;
 
-    public Chip() {
+    public Component() {
         this("U%d".formatted(CLASS_COUNTER.getAndIncrement()));
     }
 
-    public Chip(String name) {
+    public Component(String name) {
         this.name = name;
     }
 
