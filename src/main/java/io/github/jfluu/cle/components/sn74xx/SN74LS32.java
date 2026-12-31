@@ -1,8 +1,8 @@
-package io.github.jfluu.cle.components.logic;
+package io.github.jfluu.cle.components.sn74xx;
 
 import io.github.jfluu.cle.interconnect.Pin;
 
-public class SN74LS36 extends QuadLogic {
+public class SN74LS32 extends QuadLogic {
     @Override
     protected double calculate(Pin pinA, Pin pinB) {
         double a = pinA.read();
@@ -14,8 +14,8 @@ public class SN74LS36 extends QuadLogic {
         boolean b_high = VI_HIGH <= b && b <= 5;
         boolean b_low = 0 <= b && b <= VI_LOW;
 
-        if (a_high || b_high) return VO_LOW;
-        else if (a_low && b_low) return VO_HIGH;
+        if (a_high || b_high) return VO_HIGH;
+        else if (a_low && b_low) return VO_LOW;
         else return 0;
     }
 }

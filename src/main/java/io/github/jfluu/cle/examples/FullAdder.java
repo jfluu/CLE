@@ -1,9 +1,9 @@
 package io.github.jfluu.cle.examples;
 
 import io.github.jfluu.cle.components.Component;
-import io.github.jfluu.cle.components.logic.SN74LS08;
-import io.github.jfluu.cle.components.logic.SN74LS32;
-import io.github.jfluu.cle.components.logic.SN74LS86;
+import io.github.jfluu.cle.components.sn74xx.SN74LS08;
+import io.github.jfluu.cle.components.sn74xx.SN74LS32;
+import io.github.jfluu.cle.components.sn74xx.SN74LS86;
 import io.github.jfluu.cle.interconnect.Net;
 
 public class FullAdder {

@@ -1,8 +1,8 @@
-package io.github.jfluu.cle.components.logic;
+package io.github.jfluu.cle.components.sn74xx;
 
 import io.github.jfluu.cle.interconnect.Pin;
 
-public class SN74LS02 extends QuadLogicAlt {
+public class SN74LS36 extends QuadLogic {
     @Override
     protected double calculate(Pin pinA, Pin pinB) {
         double a = pinA.read();
