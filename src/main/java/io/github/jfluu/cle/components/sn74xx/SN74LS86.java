@@ -8,11 +8,11 @@ public class SN74LS86 extends QuadLogic {
         double a = pinA.read();
         double b = pinB.read();
 
-        boolean a_high = VI_HIGH <= a && a <= 5;
-        boolean a_low = 0 <= a && a <= VI_LOW;
+        boolean a_high = VI_HIGH <= a && a <= VI_MAX;
+        boolean a_low = VI_MIN <= a && a <= VI_LOW;
 
-        boolean b_high = VI_HIGH <= b && b <= 5;
-        boolean b_low = 0 <= b && b <= VI_LOW;
+        boolean b_high = VI_HIGH <= b && b <= VI_MAX;
+        boolean b_low = VI_MIN <= b && b <= VI_LOW;
 
         if (a_low && b_low) return VO_LOW;
         else if (a_high && b_high) return VO_LOW;
